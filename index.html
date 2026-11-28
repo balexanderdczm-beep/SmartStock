@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartStock</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>SmartStock</h1>
+        <p>Sistema de control de inventario</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Registrar producto</h2>
+            <form id="formulario">
+                <input type="text" id="nombre" placeholder="Nombre del producto" required>
+                <input type="number" id="cantidad" placeholder="Cantidad" min="0" step="1" required>
+                <input type="number" id="precio" placeholder="Precio" min="0" step="0.01" required>
+                <button type="submit">Guardar producto</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Inventario de productos</h2>
+            <input type="search" id="buscar" placeholder="Buscar producto...">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="inventario"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>SmartStock | Sistema de inventario 2026</footer>
+    <script src="inventario.js"></script>
+</body>
+</html>
