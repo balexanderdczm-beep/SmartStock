@@ -52,4 +52,4 @@ Por estas razones, GitFlow fue seleccionado como metodología para el desarrollo
 
 ## Versión
 
-1.0.0
+1.0.1
