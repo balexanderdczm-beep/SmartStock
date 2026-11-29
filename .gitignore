@@ -1,0 +1,14 @@
+# Archivos temporales
+*.tmp
+*.log
+*~
+
+# Archivos de configuracion privada
+.env
+
+# Dependencias
+node_modules/
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
