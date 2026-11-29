@@ -1,1 +1,1 @@
-SmartStock version 1.0
+SmartStock version 1.0.1
