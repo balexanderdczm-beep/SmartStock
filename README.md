@@ -19,3 +19,4 @@ Permite administrar productos, cantidades, precios y existencias.
 - Eliminacion de productos.
 - Almacenamiento local de datos.
 
+Para ejecutar SmartStock, abrir index.html en el navegador.
